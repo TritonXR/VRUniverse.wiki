@@ -8,4 +8,4 @@
 
 <p>Tools: What headset are you using? What hardware/software do you plan on using (i.e. Unity)?</p>
 
-<p>Members/History/Collaboration</p>
+<p>Members/History/Collaboration. Insert names of members alongside appropriate quarter. Also insert picture/video from that quarter to illustrate change in development.</p>
