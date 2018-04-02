@@ -35,7 +35,7 @@
 <br>
 
 ### Fall 2017 - https://www.youtube.com/watch?v=RACA0ifu_5g
-<img align=right src="http://vruniverse.herokuapp.com/public/images/fall17.png" alt="VR Club Universe FA17" height="300" width="450">
+<img align=right src="http://vruniverse.herokuapp.com/public/images/fall17.png" alt="VR Club Universe FA17" height="200" width="350">
 
 <b>Members (8)</b>
 * Kristin Agcaoili (Project Lead)
@@ -52,7 +52,7 @@
 <br>
 
 ### Spring 2017 - https://www.youtube.com/watch?v=eQo5MkgLEhk
-<img align=right src="http://vruniverse.herokuapp.com/public/images/Image_SP17.png" alt="VR Club Universe SP17" height="250" width="450">
+<img align=right src="http://vruniverse.herokuapp.com/public/images/Image_SP17.png" alt="VR Club Universe SP17" height="200" width="350">
 
 <b>Members (6)</b>
 * Kristin Agcaoili (Project Lead)
@@ -67,7 +67,7 @@
 <br>
 
 ### Winter 2017 - https://www.youtube.com/watch?v=7p8kwTa1Zhc
-<img align=right src="http://vruniverse.herokuapp.com/public/images/VRClubUni.png" alt="VR Club Universe WI17" height="250" width="450">
+<img align=right src="http://vruniverse.herokuapp.com/public/images/VRClubUni.png" alt="VR Club Universe WI17" height="150" width="350">
 
 <b>Members (8)</b>
 * Kristin Agcaoili (Project Lead)
