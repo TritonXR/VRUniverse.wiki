@@ -34,9 +34,10 @@
 <br>
 <br>
 
+### Fall 2017 - https://www.youtube.com/watch?v=RACA0ifu_5g
 <img align=right src="http://vruniverse.herokuapp.com/public/images/fall17.png" alt="VR Club Universe FA17" height="300" width="450">
 
-<b>Fall 2017 (8 members)</b>
+<b>Members (8)</b>
 * Kristin Agcaoili (Project Lead)
 * Prasanth Abraham (Unity Programmer)
 * Eunice Chan (User Experience Designer)
@@ -50,9 +51,10 @@
 <br>
 <br>
 
+### Spring 2017 - https://www.youtube.com/watch?v=eQo5MkgLEhk
 <img align=right src="http://vruniverse.herokuapp.com/public/images/Image_SP17.png" alt="VR Club Universe SP17" height="250" width="450">
 
-<b>Spring 2017 (6 members)</b>
+<b>Members (6)</b>
 * Kristin Agcaoili (Project Lead)
 * Prasanth Abraham (Unity Programmer)
 * Dana Kimball (Unity Programmer)
@@ -64,9 +66,10 @@
 <br>
 <br>
 
+### Winter 2017 - https://www.youtube.com/watch?v=7p8kwTa1Zhc
 <img align=right src="http://vruniverse.herokuapp.com/public/images/VRClubUni.png" alt="VR Club Universe WI17" height="250" width="450">
 
-<b>Winter 2017 (8 members)</b>
+<b>Members (8)</b>
 * Kristin Agcaoili (Project Lead)
 * Prasanth Abraham (Unity Programmer, Scene Design)
 * Giovanni Aguirre (Unity Programmer, Scene Design, 3D Modeling)
