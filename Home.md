@@ -1,4 +1,5 @@
 <p>Welcome to the VRUniverse wiki!</p>
+<p><i>Last Updated: April 1, 2018</i></p>
 
 <p>Description: A description of your project, what it is, and who it’s for. Elaborate from README.</p>
 
