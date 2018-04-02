@@ -10,10 +10,59 @@
 
 <p>VR Club Universe acts as medium to view these projects with the HTC Vive (and eventually Oculus Rift) all without removing one’s headset. Because taking off and putting on the headset is immersion breaking and time-consuming, we strive to give users the ability to navigate all the projects available in the provided platform in one system. The application is developed through the Unity Game Engine.</p>
 
-<p>We believe that this application can be useful to both students at UC San Diego and people off-campus. Students who submit their project to VR Club Universe can preserve their legacies and their contributions to the club and to the industry. Within VR Club, this application can be used to demo student projects to other students and potential collaborators. For people off-campus, VR Club Universe can serve as a medium to view Virtual Reality projects made by students to promote networking with industry professionals. Because each project is sorted by the year it was published, through continuous submissions, it could be possible to create a timeline of student projects from the early days of Virtual Reality to whatever future that awaits it.
+<p>We believe that this application can be useful to both students at UC San Diego and people off-campus. Students who submit their project to VR Club Universe can preserve their legacies and their contributions to the club and to the industry. Within VR Club, this application can be used to demo student projects to other students and potential collaborators. For people off-campus, VR Club Universe can serve as a medium to view Virtual Reality projects made by students to promote networking with industry professionals. Because each project is sorted by the year it was published, through continuous submissions, it could be possible to create a timeline of student projects from the early days of Virtual Reality to whatever future that awaits it.</p>
 
-To find more about the development, check out the rest of our Wiki pages! To find information on the projects inside VR Universe, check out our website http://vruniverse.herokuapp.com/.
+<p>To find more about the development, check out the rest of our Wiki pages! To find information on the projects inside VR Universe, check out our website http://vruniverse.herokuapp.com/.</p>
 
 ## Historical Timeline
 
-<p>Members/History/Collaboration. Insert names of members alongside appropriate quarter. Also insert picture/video from that quarter to illustrate change in development.</p>
+<p>The following is an overview of the timeline of the project and provides a list of the members and their roles, as well as a picture and/or video illustrating the application. The timeline is sectioned into quarters with each quarter being roughly 8-10 weeks long starting with the latest and current quarter. Approximately, Fall is September-December, Winter is January-March, Spring is April-June.</p>
+
+<b>Winter 2018</b>
+* Kristin Agcaoili (Project Lead)
+* Prasanth Abraham (Unity Programmer)
+* Eunice Chan (User Experience Designer)
+* Xinyi He (Unity Programmer, Scene Design)
+* Dana Kimball (Unity Programmer)
+* Xin Li (Unity Programmer)
+* Henry Narabe (Unity Programmer, 3D Modeling)
+* Subhankar Panda (Web Lead)
+* Rui Ren (Web Developer)
+
+<b>Fall 2017</b>
+* Kristin Agcaoili (Project Lead)
+* Prasanth Abraham (Unity Programmer)
+* Eunice Chan (User Experience Designer)
+* Dana Kimball (Unity Programmer)
+* Henry Narabe (Unity Programmer)
+* Subhankar Panda (Web Lead)
+* Rui Ren (Web Developer)
+* Virginia Xu (Web Developer)
+
+<b>Spring 2017</b>
+* Kristin Agcaoili (Project Lead)
+* Prasanth Abraham (Unity Programmer)
+* Dana Kimball (Unity Programmer)
+* Cortez Page (Unity Programmer)
+* Subhankar Panda (Unity Programmer)
+* Michelle Viado (Scene Design, 3D Modeling)
+
+<b>Winter 2017</b>
+* Kristin Agcaoili (Project Lead)
+* Prasanth Abraham (Unity Programmer, Scene Design)
+* Giovanni Aguirre (Unity Programmer, Scene Design, 3D Modeling)
+* Molly Li (Unity Programmer, Scene Design)
+* Allen Lin (Unity Programmer)
+* Brittany Newton (Scene Design)
+* April Tran (Scene Design)
+* Michelle Viado (Scene Design, 3D Modeling)
+
+
+
+
+
+
+
+
+
+
