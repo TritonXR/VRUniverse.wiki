@@ -12,7 +12,7 @@
 
 <p>We believe that this application can be useful to both students at UC San Diego and people off-campus. Students who submit their project to VR Club Universe can preserve their legacies and their contributions to the club and to the industry. Within VR Club, this application can be used to demo student projects to other students and potential collaborators. For people off-campus, VR Club Universe can serve as a medium to view Virtual Reality projects made by students to promote networking with industry professionals. Because each project is sorted by the year it was published, through continuous submissions, it could be possible to create a timeline of student projects from the early days of Virtual Reality to whatever future that awaits it.</p>
 
-<p>To find more about the development, check out the rest of our Wiki pages! To find information on the projects inside VR Universe, check out our website http://vruniverse.herokuapp.com/.</p>
+<p>To find more about the development, check out the rest of our Wiki pages! To find information on the projects inside VR Universe, check out our <a href="http://vruniverse.herokuapp.com/">website</a>.</p>
 
 ## Historical Timeline
 
