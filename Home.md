@@ -1,4 +1,3 @@
-## About VR Club Universe
 <p><i>Last Updated: April 1, 2018</i></p>
 
 <i><p align=center>“Explore a creative space showcasing member projects of all kinds and skill levels.”</p>
