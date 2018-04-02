@@ -51,7 +51,7 @@
 <br>
 <br>
 
-### Spring 2017 - https://www.youtube.com/watch?v=eQo5MkgLEhk
+### Spring 2017 - No Video
 <img align=right src="http://vruniverse.herokuapp.com/public/images/Image_SP17.png" alt="VR Club Universe SP17" height="200" width="350">
 
 <b>Members (6)</b>
