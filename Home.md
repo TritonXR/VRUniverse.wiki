@@ -7,3 +7,5 @@
 <p>Goals: Where do you see this project going in the long-term? What do you hope for its future?</p>
 
 <p>Tools: What headset are you using? What hardware/software do you plan on using (i.e. Unity)?</p>
+
+<p>Members/History/Collaboration</p>
