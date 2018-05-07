@@ -67,7 +67,9 @@
 <br>
 
 ### Winter 2017 (Beginner) - https://www.youtube.com/watch?v=7p8kwTa1Zhc
-<img align=right src="https://github.com/UCSDVR/VRUniverse/Wiki/1_Image_WI17" alt="VR Club Universe WI17" height="150" width="350">
+<img align=right src="VRUniverse/Wiki/1_Image_WI17.png" alt="VR Club Universe WI17" height="150" width="350">
+
+![name](https://github.com/UCSDVR/VRUniverse/Wiki/1_Image_WI17.png)
 
 <b>Members (8)</b>
 * Kristin Agcaoili (Project Lead)
