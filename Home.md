@@ -35,7 +35,7 @@
 <br>
 
 ### Fall 2017 (Intermediate) - https://www.youtube.com/watch?v=RACA0ifu_5g
-<img align=right src="https://github.com/UCSDVR/Wiki/3_Image_FA17" alt="VR Club Universe FA17" height="200" width="350">
+<img align=right src="https://github.com/UCSDVR/VRUniverse/Wiki/3_Image_FA17" alt="VR Club Universe FA17" height="200" width="350">
 
 <b>Members (8)</b>
 * Kristin Agcaoili (Project Lead)
@@ -52,7 +52,7 @@
 <br>
 
 ### Spring 2017 (Beginner) - No Video
-<img align=right src="https://github.com/UCSDVR/Wiki/2_Image_SP17" alt="VR Club Universe SP17" height="200" width="350">
+<img align=right src="https://github.com/UCSDVR/VRUniverse/Wiki/2_Image_SP17" alt="VR Club Universe SP17" height="200" width="350">
 
 <b>Members (6)</b>
 * Kristin Agcaoili (Project Lead)
@@ -67,7 +67,7 @@
 <br>
 
 ### Winter 2017 (Beginner) - https://www.youtube.com/watch?v=7p8kwTa1Zhc
-<img align=right src="https://github.com/UCSDVR/Wiki/1_Image_WI17" alt="VR Club Universe WI17" height="150" width="350">
+<img align=right src="https://github.com/UCSDVR/VRUniverse/Wiki/1_Image_WI17" alt="VR Club Universe WI17" height="150" width="350">
 
 <b>Members (8)</b>
 * Kristin Agcaoili (Project Lead)
