@@ -19,6 +19,8 @@
 <p>The following is an overview of the timeline of the project and provides a list of the members and their roles, as well as a picture and/or video illustrating the application. The timeline is sectioned into quarters with each quarter being roughly 8-10 weeks long starting with the latest and current quarter. Approximately, Fall is September-December, Winter is January-March, Spring is April-June. Furthermore, our project started off as a Beginner Project with 2.5-5 hours of commitment and recently upgraded to become an Intermediate Project with 5-7.5 hours of commitment.</p>
 
 ### Winter 2018 (Intermediate) - https://www.youtube.com/watch?v=eQo5MkgLEhk
+<img align=right src="https://github.com/UCSDVR/VRUniverse/blob/master/Wiki/4_Image_WI18.png" alt="VR Club Universe FA17" height="200" width="350">
+
 <b>Members (9)</b>
 * Kristin Agcaoili (Project Lead)
 * Prasanth Abraham (Unity Programmer)
