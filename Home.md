@@ -1,4 +1,4 @@
-<p><i>Last Updated: May 6, 2018</i></p>
+<p><i>Last Updated: May 7, 2018</i></p>
 
 <i><p align=center>“Explore a creative space showcasing member projects of all kinds and skill levels.”</p>
 
